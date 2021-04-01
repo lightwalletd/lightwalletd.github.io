@@ -1,0 +1,31 @@
+Hosting Warrant Canary, April 1st 2021
+
+1. We have not placed any backdoors into our software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. Jump in cancer diagnoses at 65 implies patients wait for Medicare (stanford.edu)
+2. Tracing Paper (2020) (logicmag.io)
+3. Beach High School (cruzio.com)
+4. The sixtyforgan: Commodore 64 equipped with a spring reverb (linusakesson.net)
+5. Scientists create simple synthetic cell (nist.gov)
+6. Google Maps will soon default to the route with the lowest carbon footprint (blog.google)
+7. Inside a viral website (notfunatparties.substack.com)
+8. Fighting cryptojacking and doing good things with content security policies (troyhunt.com)
+9. The Collapse of Puerto Rico’s Iconic Telescope (newyorker.com)
+10. Turing Award goes to Aho and Ullman (nytimes.com)
+11. Hitachi to buy U.S. software developer GlobalLogic for $9.6B (reuters.com)
+12. Update on campaign targeting security researchers (blog.google)
+13. The deck we used to raise our seed funding (airbyte.io)
+14. Fixing the Oldest and Nastiest Bug in Commodore Basic (c65gs.blogspot.com)
+15. TrueVault (YC W14) is hiring an engineering lead for a new data privacy product (ycombinator.com)
+16. How to Color in a Coloring Book – Algorithm [pdf] (media.mit.edu)
+17. YouTube to Remove Dislikes (twitter.com/youtube)
+18. Android's new Bluetooth stack rewrite (Gabeldorsh) is written with Rust (googlesource.com)
+19. Latest Mozilla VPN features (blog.mozilla.org)
+20. Nil in Go is typed in theory and sort of untyped in practice (utoronto.ca)
+21. TLA+ Action Properties (hillelwayne.com)
