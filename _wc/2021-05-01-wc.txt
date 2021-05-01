@@ -1,0 +1,31 @@
+Hosting Warrant Canary, May 1st 2021
+
+1. We have not placed any backdoors into our software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. Audacity Aquired by Muse Group (scoringnotes.com)
+2. Internal Combustion Engine (ciechanow.ski)
+3. Piano teacher gets copyright claim for Beethoven’s Moonlight Sonata [video] (youtube.com)
+4. GitHub repository for Sedgewick's Algorithms is taken down (github.com/kevin-wayne)
+5. Simplifier (simplifier.neocities.org)
+6. Show HN: A RISC-V core in Racket (baierouge.fr)
+7. PySDR: A Guide to SDR and DSP Using Python [video] (fosdem.org)
+8. Flocculant/Disinfectant Powder (cdc.gov)
+9. Smarking (YC W15) Is Hiring a Head of Engineering to Scale Product (lever.co)
+10. Show HN: Second-Chance Pool (ycombinator.com)
+11. Louis Rossmann: A Conversation with Steve Lehto on Right to Repair (youtube.com)
+12. John Tiller Has Died (johntillersoftware.com)
+13. The Pedal Movie (reverb.com)
+14. The Humble img Element and Core Web Vitals (smashingmagazine.com)
+15. Implicit In-order Forests: Zooming a billion trace events at 60fps (thume.ca)
+16. Sir Douglas Nicholls (wikipedia.org)
+17. Weary of Work (laphamsquarterly.org)
+18. SSD makers start warning that mining products like ChiaCoin will void warranty (guru3d.com)
+19. Launch HN: Porter (YC S20) – Open-source Heroku in your own cloud
+20. “About one-third of Basecamp employees accepted buyouts today” (twitter.com/caseynewton)
+21. So I finally sorted out what happened to my brain (twitter.com/tinkersec)
