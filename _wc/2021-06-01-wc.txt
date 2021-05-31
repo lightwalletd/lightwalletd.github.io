@@ -1,0 +1,31 @@
+Hosting Warrant Canary, June 1st 2021
+
+1. We have not placed any backdoors into our software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. How the Commodore Amiga Powered Your Cable System in the '90s – Atlas Obscura (atlasobscura.com)
+2. GraphQL Conf. is back in 2021 and has gone completely online and free (graphqlconf.org)
+3. You Are Not “Addicted” to Technology (jasonfeifer.com)
+4. File Permissions: the painful side of Docker (2019) (gougousis.net)
+5. How peculiar it is: on Edward Gorey (lrb.co.uk)
+6. FOSS-north 2021 is now live, virtual and streamed for free online (foss-north.se)
+7. Somewhere Under My Left Ribs: A Nurse’s Story (2018) (longreads.com)
+8. Neural Networks Emulate Any Guitar Pedal for $120 (hackaday.com)
+9. Agapé (YC S21) Is Hiring a Founding Lead Engineer (notion.so)
+10. Space Debris Has Hit and Damaged the International Space Station (sciencealert.com)
+11. Scamp – a homebrew 16-bit CPU (incoherency.co.uk)
+12. Exxon Lost a Board Battle with a Small Hedge Fund (nytimes.com)
+13. Apollo-Soyuz Mission: When the Space Race Ended (discovermagazine.com)
+14. Cities with the Best Work-Life Balance 2021 (getkisi.com)
+15. Noisy appliances: How loud is your house? (bbc.co.uk)
+16. Known-Plaintext Attack (wikipedia.org)
+17. TermPair: Terminal sharing with AES-GCM 128 bit end-to-end encryption (github.com/cs01)
+18. China allows couples to have three children (bbc.com)
+19. SXS switching cutover to ESS, live at Glendale CA central office (1984) [video] (youtube.com)
+20. Yangtze dam separates Paddlefish, largest, from spawn, now extinct (nationalgeographic.com)
+21. Show HN: Notion API Go SDK (github.com/jomei)
