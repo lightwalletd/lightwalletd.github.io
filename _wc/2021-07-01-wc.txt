@@ -1,0 +1,31 @@
+Hosting Warrant Canary, July 1st 2021
+
+1. We have not placed any backdoors into our software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. Official Playstation 1 Development Kit (Hardware) (2020) (retroreversing.com)
+2. SparkFun Hooks a Patent Troll (sparkfun.com)
+3. The most precious resource is agency (simonsarris.substack.com)
+4. Lucky Lotto, chaos engineering but for teams (danlebrero.com)
+5. Download Speeds: What Do 2G, 3G, 4G and 5G Mean (kenstechtips.com)
+6. Hacking a PC sound card to read temperature and liquid level sensors (nagimov.me)
+7. Otter Browser (otter-browser.org)
+8. Taktile (YC S20) Is Hiring a Full Stack Developer (ycombinator.com)
+9. Functional, declarative audio applications (nickwritesablog.com)
+10.	Is Facebook's “Prophet” the time-series Messiah or just a naughty boy? (microprediction.com)
+11.	Monochromatic Portraits with GLSL (rosenzweig.io)
+12.	Asking developers to do QA is broken – why anyone should own QA (rainforestqa.com)
+13.	Move fast, but understand the problem first (jacobobryant.com)
+14.	For the Love of Troff (2020) [pdf] (schemamania.org)
+15.	Flowers of Fire: Illustrations from Japanese Fireworks Catalogues (ca. 1880s) (publicdomainreview.org)
+16.	Mass Observation Project: recording everyday life in Britain (massobs.org.uk)
+17.	Ancient weights helped create Europe’s first market more than 3k years ago (sciencemag.org)
+18.	Any Encoding, Ever (thephd.dev)
+19.	A study of musical scales (2017) (ianring.com)
+20.	Globally Distributed Postgres (fly.io)
+21.	A 1982 chess computer plays itself by mechanically moving the pieces [video] (youtube.com)
