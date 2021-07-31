@@ -1,0 +1,31 @@
+Hosting Warrant Canary, August 1st 2021
+
+1. We have not placed any backdoors into our software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. Cory Doctorow: Past Performance is Not Indicative of Future Results (2020) (locusmag.com)
+2. Faster CRDTs: An Adventure in Optimization (josephg.com)
+3. We Still Don’t Get Things Done (wired.com)
+4. As lockdowns lift, media firms brace for an “attention recession” (economist.com)
+5. Observation of Time-Crystalline Eigenstate Order on a Quantum Processor (arxiv.org)
+6. Zendar (YC S17) is hiring a platform software engineer (ashbyhq.com)
+7. Typos, tricks and misprints (aeon.co)
+8. Hosting SQLite Databases on GitHub Pages (phiresky.netlify.app)
+9. Show HN: Micro HTTP server in 22 lines of C (twitter.com/ilyakurdyukov)
+10. The Retrocomputing Archive (retroarchive.org)
+11. Medals at Tokyo olympics are recycled from discarded electronic equipment (cosmosmagazine.com)
+12. TheBoard: Collaborative Whiteboard powered by matrix protocol and infrastucture (github.com/toger5)
+13. The Human Brain in Numbers: A Linearly Scaled-Up Primate Brain (2009) (nih.gov)
+14. Has the lead-crime hypothesis been debunked? (jabberwocking.com)
+15. Department of Justice Statement on SolarWinds Update (justice.gov)
+16. A Century of Science Fiction That Changed How We Think About the Environment (mitpress.mit.edu)
+17. Employee shortages: Where have all the workers gone? (bbc.co.uk)
+18. Recursion in SQL Explained Visually (2020) (denis-lukichev.medium.com)
+19. Build Your Own Metal Working Shop from Scrap (2011) (gingerybookstore.com)
+20. Lumen: Alternative BEAM implementation, designed for WebAssembly (github.com/lumen)
+21. I, Token: The untold story of the hole in Bitcoin's heart (brettscott.substack.com)
