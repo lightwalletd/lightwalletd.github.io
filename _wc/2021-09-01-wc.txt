@@ -1,0 +1,31 @@
+Warrant Canary, September 1st 2021
+
+1. We have not placed any backdoors into zcashblockexplorer.com & lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. System76 Pangolin Linux-first laptop with AMD internals now in stock (system76.com)
+2. Vintage Computer Festival Midwest 16 (vcfmw.org)
+3. CSS Nesting Module (First Public Working Draft) (w3.org)
+4. A guide to fun mathematics YouTube channels (samenright.com)
+5. Why Erlang? (fredrikholmqvist.com)
+6. You want enabling CSS selectors, not disabling ones (css-tricks.com)
+7. Some thoughts about raising the profile of Lisp (liam-on-linux.livejournal.com)
+8. Tor is a great sysadmin tool (2020) (jamieweb.net)
+9. Rolling your own minimal embedded Linux for the Raspberry Pi (kevinboone.me)
+10. The art of not taking things personally (dave-bailey.com)
+11. Multiplying Matrices Without Multiplying (arxiv.org)
+12. It's Time for Operating Systems to Rediscover Hardware (usenix.org)
+13. BuildZoom (remote project management for construction) is hiring (lever.co)
+14. Criss CP/M Provides Modern Hardware for a Classic OS (hackaday.com)
+15. Google's New AI Photo Upscaling Tech Is Jaw-Dropping (petapixel.com)
+16. Apple and Google must allow other in-app payment systems, Korean law declares (theverge.com)
+17. Adapting the OCaml Ecosystem for Multicore OCaml (ocaml.org)
+18. Docker Desktop no longer free for large companies (theregister.com)
+19. Pen Plotter Art and Algorithms, Part 1 (2017) (mattdesl.svbtle.com)
+20. William Faulkner's Nobel Prize in Literature Acceptance Speech (1949) (nobelprize.org)
+21. Roman priest’s exceptionally well-preserved remains found in Pompeii
