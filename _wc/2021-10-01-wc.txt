@@ -1,0 +1,31 @@
+Warrant Canary, October 1st 2021
+
+1. We have not placed any backdoors into zcashblockexplorer.com & lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page
+
+1. A world first: Ocean drone captures video from inside a hurricane (noaa.gov)
+2. Where Do Type Systems Come From? (felipe.rs)
+3. JSXGraph: Dynamic Mathematics with JavaScript (jsxgraph.org)
+4. Facebook Thrives on Criticism of “Disinformation” (doctorow.medium.com)
+5. Chip shortage leads carmaker Opel to shut German plant until 2022 (reuters.com)
+6. DMV approves Cruise and Waymo for commercial service in parts of Bay Area (ca.gov)
+7. Reverse-engineering an unusual IBM modem board from 1965 (righto.com)
+8. NFT Projects Are Just MLMs for Tech Elites (every.to/napkin-math)
+9. Ashby (YC W19) Is Hiring Engineers and EMs (US and Europe) (ashbyhq.com)
+10. CNLabelContactRelationYoungerCousinMothersSiblingsDaughterOrFathersSistersDaught (developer.apple.com)
+11. Always-on Processor magic: How Find My works while iPhone is powered off (naehrdine.blogspot.com)
+12. Enabling IPv6 Support for GitHub Pages (github.blog)
+13. So You Want to Compete with Roblox (fortressofdoors.com)
+14. AWS Cloud Control API, a Uniform API to Access AWS and Third-Party Services (amazon.com)
+15. Chromebook demand is plummeting as the pandemic eases (arstechnica.com)
+16. The Bulky Bears of Fat Bear Week 2021 (smithsonianmag.com)
+17. SpiceDB Is Open Source (authzed.com)
+18. Abstraction, intuition, and the “monad tutorial fallacy” (2009) (byorgey.wordpress.com)
+19. What the Robot Saw (what-the-robot-saw.com)
+20. The OpenBSD Webzine (puffy.cafe)
+21. DNS Record Types (nslookup.io)
