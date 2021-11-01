@@ -1,0 +1,31 @@
+Warrant Canary, November 1st 2021
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Avoiding bot detection: How to scrape the web without getting blocked? (github.com/niespodd)
+2. The most powerful MRI scanner in the world delivers its first images (cea.fr)
+3. Bash functions are better than I thought (cuddly-octo-palm-tree.com)
+4. Hexing the Technical Interview (2017) (aphyr.com)
+5. CT Scan of a Pumpkin (homestead.com)
+6. Show HN: Use your iPhone's camera to see any photo on your wall (apps.apple.com)
+7. Live Not by Lies (1974) (solzhenitsyncenter.org)
+8. Generally Intelligent Is Hiring Machine Learning Research Engineers (Remote, SF)
+9. Perfecting GLFW for Zig, and finding lurking undefined behavior that went unnot (hexops.com)
+10. It's hard to overstate what a scam academic and scientific publishing is (twitter.com/doctorow)
+11. Watermelons (seasonal.substack.com)
+12. Repeat Yourself, a Lot (tomtunguz.com)
+13. Trojan Source: Invisible Vulnerabilities (lightbluetouchpaper.org)
+14. A completely-from-scratch hobby operating system (github.com/klange)
+15. Mind Grenade (2019) (fourmilab.ch)
+16. Pentium on a 386 Motherboard (dependency-injection.com)
+17. How the Maestro Got His Hands Back (gq.com)
+18. A Field Guide to Japanese Mojibake (dampfkraft.com)
+19. Ask HN: How do you tackle your own negativity?
+20. How to send a real number using a single bit (and some shared randomness) (mybiasedcoin.blogspot.com)
+21. Oracle's JDK 17 – Free Again for Commercial Use (infoq.com)
