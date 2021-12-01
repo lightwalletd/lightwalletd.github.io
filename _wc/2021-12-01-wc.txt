@@ -1,0 +1,31 @@
+Warrant Canary, December 1st 2021
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. The American Prison System’s War on Reading (proteanmag.com)
+2. New cancer therapy holds potential to switch off major cancer types (princeton.edu)
+3. DESQview/X: Forgotten mid-1990s OS from the future (lunduke.substack.com)
+4. C Compiler Which Targets Excel (MS Office) (github.com/mrthefakeperson)
+5. Synthetic tissue can repair hearts, muscles, and vocal cords (mcgill.ca)
+6. FBI's ability to legally access secure messaging app content and metadata [pdf] (propertyofthepeople.org)
+7. Researchers shrink camera to the size of a salt grain (princeton.edu)
+8. German Court Rules Against Internet Security Non-Profit Quad9 (quad9.net)
+9. Texas woman wins round in lawsuit challenging swat teams destruction of her home (ij.org)
+10. An Illustrated Guide to Elliptic Curve Cryptography Validation (nccgroup.com)
+11. Alien hunters have spent 60 years finding new solutions for the Drake Equation (nationalgeographic.com)
+12. Lazygit: A simple terminal UI for Git commands (github.com/jesseduffield)
+13. Microcode Research Team (github.com/chip-red-pill)
+14. Show HN: I made a free, ad-free and open source tool for sharing private notes (burnernote.com)
+15. Julia 1.7 has been released (julialang.org)
+16. Hayao Miyazaki Prepares to Cast One Last Spell (nytimes.com)
+17. AWS Private 5G (amazon.com)
+18.	UI/UX Designer at Nimble (YC S17) – P/T with F/T option
+19. On the Party and the Princlings (scholars-stage.org)
+20. TI Silent 703 Terminal – Texas Instruments’ slick answer to clunky Teletypes (youtube.com)
+21. Overdue library book returned more than 110 years later (nbcnews.com)
