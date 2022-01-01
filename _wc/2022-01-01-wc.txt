@@ -1,0 +1,31 @@
+Warrant Canary, January 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Poll: Did you know that HN allows you to make polls?
+2. A Guide to Twitter (tasshin.com)
+3. Finding your home in game graphics programming (alextardif.com)
+4. My progress in porting Wine (haiku-os.org)
+5. Winnie the Pooh to Enter the Public Domain in 2022 (comicbook.com)
+6. Intellectual Loneliness (perell.com)
+7. Turboencabulator (wikipedia.org)
+8. Writing New System Software (borud.no)
+9. Do we need a link step? (ocallahan.org)
+10. The Modern Guide to OAuth (fusionauth.io)
+11. Coding error at Santander Bank put millions into random accounts on Christmas (cnbc.com)
+12. Fortification, Part V: The Age of Industrial Firepower (acoup.blog)
+13. Stupid Patterns (darshit.dev)
+14. Unicode Normalization Forms: When ö ≠ ö (opencore.ch)
+15. New Findings on the Mycenaean Cemetery at the 'Palace of Nestor' in Pylos (archaeologynewsnetwork.blogspot.com)
+16. Don't Waste the Good Days (seths.blog)
+17. GLADOS – Generic Life Activity Data Organization System (github.com/kaustubh-karkare)
+18. Show HN: Browser based deep fakes in pure JavaScript (omg.lol)
+19. Reverse-engineering a Roku to control background lights (ammaraskar.com)
+20. How Y Combinator Changed the World (wired.com)
+21. Ask HN: Is it still worth learning Kubernetes in 2022?
