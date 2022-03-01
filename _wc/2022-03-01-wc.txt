@@ -1,0 +1,31 @@
+Warrant Canary, March 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. US PTO rules against Univ of California, argues that Broad Inst invented CRISPR (scribd.com)
+2. Solid.js feels like what I always wanted React to be (typeofnan.dev)
+3. How to take credit for someone else's work on GitHub (repography.com)
+4. Serious flaws in the way Samsung phones encrypt key material in TrustZone (twitter.com/matthew_d_green)
+5. Show HN: A more social, Amazon-free alternative to Goodreads (booqsi.com)
+6. Fork() is evil; vfork() is goodness; afork() would be better; clone() is stupid (gist.github.com)
+7. No user accounts, by design (f-droid.org)
+8. Playdate Software Development Kit is now available for free to all (play.date)
+9. Namecheap: Russia Service Termination
+10. Orwell's Proposed Preface to ‘Animal Farm’ (1945) (orwell.ru)
+11. Generally Intelligent (YC S17) Is Hiring Machine Learning Research Engineers
+12. The Radical Woman Behind “Goodnight Moon” (newyorker.com)
+13. Nostalgia MacPaint (withdiagram.com)
+14. The 47M Year Old Primate from Germany (thenewworldpost.com)
+15. TSMC R&D chief: There’s light at the end of the chip shortage (ieee.org)
+16. State Bar of California addresses breach of confidential data (ca.gov)
+17. F-Droid – alternative to Google Play store (f-droid.org)
+18. Launch HN: Drifting in Space (YC W22) – A server process for every user (driftingin.space)
+19. Pokitto: Open-source pocket gaming console (pokitto.com)
+20. Solar-powered system offers a route to inexpensive desalination (news.mit.edu)
+21. The Life of Pi: Ten Years of Raspberry Pi (cam.ac.uk)
