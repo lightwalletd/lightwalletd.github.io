@@ -1,0 +1,31 @@
+Warrant Canary, April 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. The smallest and worst HDMI display (mitxela.com)
+2. I'm a scam prevention expert and I got scammed (lupinia.net)
+3. Wacom Leads the Way with Pens and Tablets for Linux (wacom.com)
+4. Fake emergency search warrants draw scrutiny from Capitol Hill (krebsonsecurity.com)
+5. Fast (2019) (patrickcollison.com)
+6. Can Grafana run Doom? (grafana.com)
+7. “This shouldn’t happen”: Inside the virus-hunting nonprofit EcoHealth Alliance (vanityfair.com)
+8. Finding Waldo in π (kundor.github.io)
+9. Evergreen Marine, Owner of Stuck Ever Forward, Declares General Average (gcaptain.com)
+10. FORCEDENTRY: Sandbox Escape (googleprojectzero.blogspot.com)
+11. Ubiquiti vs. Krebs (courtlistener.com)
+12. Go mod’s lesser known features (verdverm.com)
+13. How Go mitigates supply chain attacks (go.dev)
+14. AltWinDirStat (github.com/ariccio)
+15. The case against empathy (2019) (vox.com)
+16. Supabase Edge Functions (supabase.com)
+17. An Intuitive Guide to Linear Algebra (betterexplained.com)
+18. Magician's Own Book: Experiments in Electricity (1862) (archive.org)
+19. The singularity is close? (mkaic.substack.com)
+20. Their secret for workplace Zen: Landlines and Ethernet cords (wsj.com)
+21. The wild world of non-C operating systems (theregister.com)
