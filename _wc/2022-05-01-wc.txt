@@ -1,0 +1,31 @@
+Warrant Canary, May 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Removing characters from strings faster with AVX-512 (lemire.me)
+2. Things I don’t want to do to grow my side project (wagslane.dev)
+3. We think this cool study we found is flawed. Help us reproduce it (pudding.cool)
+4. The Niche Programmer (ano.ee)
+5. Show HN: How to Professionally Say (akashrajpurohit.com)
+6. New C++ features in GCC 12 (redhat.com)
+7. I accidentally loaned all my money to the US government (beanlog.vercel.app)
+8. The awake ape: Why people sleep less than their primate relatives (knowablemagazine.org)
+9. Technocrats Triumphed at Apple (nytimes.com)
+10. Ancient Genes for Symbiosis Hint at Mitochondria’s Origins (quantamagazine.org)
+11. Remotewide – Find remote jobs with location independent pay (remotewide.co)
+12. Modern Pandas (Part 2): Method Chaining (tomaugspurger.github.io)
+13. The free 30 day Build & Sell startup challenge (buildsell30.com)
+14. Review: Stanley Parable: Ultra Deluxe is a mandatory game for comedy fans (arstechnica.com)
+15. Show HN: A Web-Based Modular Drum Machine for You to Play With (noisecraft.app)
+16. My startup is broken (caseysoftware.com)
+17. Ask HN: Do you rewrite pull requests?
+18. Xfig (sourceforge.net)
+19. Where Do Research Problems Come From? (tratt.net)
+20. PocketBook Dissassembly and Root (2017) (wxcafe.net)
+21. Adopting Matrix at the Gnome Foundation (ergaster.org)
