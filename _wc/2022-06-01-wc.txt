@@ -1,0 +1,31 @@
+Warrant Canary, June 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Tim Hortons app violated laws in collection of ‘vast amounts’ of location data (priv.gc.ca)
+2. Ask HN: Who is hiring? (June 2022)
+3. Ffmpeg Buddy (evanhahn.github.io)
+4. ClojureDocs – Community-powered documentation and examples for Clojure (clojuredocs.org)
+5. All About Libpas, Phil's Super Fast Malloc (github.com/webkit)
+6. The First Lisp Compiler (texdraft.github.io)
+7. When the us military launched 500M needles into space (wearethemighty.com)
+8. DOJ charges former OpenSea employee for insider NFT trading (justice.gov)
+9. Finley (YC W21) is hiring fintech software engineers (US remote)
+10. GraphJin – An Instant GraphQL to SQL Compiler (graphjin.com)
+11. The History of the Web, Timeline (thehistoryoftheweb.com)
+12. How to Make the Universe Think for Us (quantamagazine.org)
+13. Show HN: Firefox extension to obfuscate web page text (addons.mozilla.org)
+14. TomTom to cut 10% of jobs due to improved automation (tomtom.com)
+15. Entity Resolution: The most common data science challenge (magniv.io)
+16. Show HN: BrainIDE – A feature-packed brainfuck compiler (github.com/lovethefrogs)
+17. Show HN: An open source alternative to Evernote (Self Hosted) (github.com/git-noter)
+18. Monterey’s Finder Find memory leak may not be fixed (eclecticlight.co)
+19. New Computer Language Benchmarks Game metric: time + source code size (debian.net)
+20. What Good, Cash-Strapped Hiring Looks Like (commoncog.com)
+21. John Rawls and the “Veil of Ignorance” (okstate.edu)
