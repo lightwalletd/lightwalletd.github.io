@@ -1,0 +1,31 @@
+Warrant Canary, July 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Visualizing Algorithms (2014) (ocks.org)
+2. Germany’s move to legalise cannabis expected to create ‘domino effect’ (theguardian.com)
+3. Modern city dwellers have lost about half their gut microbes (science.org)
+4. Mozilla and Google Objections Overruled on “Decentralized Identifiers” by W3C (w3.org)
+5. What? More 8-Bit Microcontrollers? (eejournal.com)
+6. Steelmanning: Discover the truth by helping your opponent (themindcollection.com)
+7. Xcode 14 deprecates bitcode for watchOS and tvOS (developer.apple.com)
+8. YouTube BANNED my Debunking Video but leaves DEADLY how-to vids online, 34 dead (youtube.com)
+9. Ask HN: Where and how do you find your early adoptors?
+10. Mathematics and Magic: The de Bruijn Card Trick (2015) (utexas.edu)
+11. Driverless robotaxi fleet paralyzed for hours in San Francisco (thelastdriverlicenseholder.com)
+12. Toys, Secrets, and Cycles: Lessons from the 2000s (cdixon.mirror.xyz)
+13. CEO test-drives Mojo Vision's smart augmented reality contact lens (newatlas.com)
+14. The Feynman Technique 2.0: How to Take Your Learning to the Next Level (themindcollection.com)
+15. Kaspersky: Poorly detected backdoor targeting governments and NGOs around globe (kaspersky.com)
+16. Long live software easter eggs (acm.org)
+17. Minecraft content creator Technoblade has died (dotesports.com)
+18. Can a Corporation “Own” a Color? (thehustle.co)
+19. The Perils of Audience Capture (gurwinder.substack.com)
+20. How are the bees? (nautil.us)
+21. Pronunciation Guide for Unix (ss64.com)
