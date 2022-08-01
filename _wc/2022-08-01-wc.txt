@@ -1,0 +1,31 @@
+Warrant Canary, August 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Why I built a dictionary app (wordnote.app)
+2. A Mormon housewife turned a fake diary into an enormous best-seller (newyorker.com)
+3. EasyRPG (easyrpg.org)
+4. RISC-V based single board computers are getting there (bret.dk)
+5. A looming copper crunch and why recycling can’t fix it (mining.com)
+6. Differentiable Programming from Scratch (thenumb.at)
+7. It's time for Army Corps of Engineers to investigate moving water West (desertsun.com)
+8. Public domain POSIX make (frippery.org)
+9. Meshtastic: A Review (tylercipriani.com)
+10. Fresnel Integral (wikipedia.org)
+11. Kubernetes reinvented virtual machines in a good sense (iximiuz.com)
+12. Lyra: Fast, in-memory, typo-tolerant, full-text search engine in TypeScript (github.com/nearform)
+13. If only Borland had stuck with Turbo Modula-2 for CP/M (2013) (techtinkering.com)
+14. End of the Machinery Game Engine
+15. New Ghostscript PDF interpreter (ghostscript.com)
+16. Tang Nano 9K – FPGA SBC with HDMI (sipeed.com)
+17. Put down devices, let your mind wander, study suggests (apa.org)
+18. The many flavors of hashing (volution.ro)
+19. Patterns (YC S21) is hiring devs to build the Figma for data (patterns.app)
+20. Nuclear energy is clean (collectifission.nl)
+21. Australian activist can't use encrypted apps, must let police access phone (abc.net.au)
