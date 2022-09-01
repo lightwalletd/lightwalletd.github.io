@@ -1,0 +1,31 @@
+Warrant Canary, September 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month till March 2023 following which we plan to publish quaterly transparency reports in-line with best practices of world-wide infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Former world champion reveals that she was ordered to lose Olympic semi-final (tv2.dk)
+2. Compressing Images with Stable Diffusion (stavros.io)
+3. Dear Linux, Privileged Ports Must Die (ar.al)
+4. WebKit on GitHub (webkit.org)
+5. The Dictatorship of the Articulate (florentcrivello.com)
+6. Random Google Street View (randomstreetview.com)
+7. Another ship stuck in Suez Canal – Affinity V (marinetraffic.com)
+8. Cognitive loads in programming (rpeszek.github.io)
+9. Athletics at the 1904 Summer Olympics: Men's Marathon (wikipedia.org)
+10. US Government Bans Export of Nvidia A100 and H100 GPUs to China and Russia (sec.gov)
+11. Scientific grant applications are getting heavier on hype (statnews.com)
+12. Fylm: Web's most advanced colour corrector (fylm.ai)
+13. 134.5 kg Concrete Bike [video] (youtube.com)
+14. Falsehoods programmers believe about email (beesbuzz.biz)
+15. Launch HN: Payload (YC S22) – Headless CMS for Developers
+16. UBC team developing oral insulin tablet sees breakthrough results (ubc.ca)
+17. Show HN: Encrypted Git hosting should be easy (github.com/nathants)
+18. YKK zippers: Why so many designers use them (2012) (slate.com)
+19. You may not need a bundler for your NPM library (cmdcolin.github.io)
+20. Fake musicians: a million-dollar Instagram verification scheme (propublica.org)
+21. The Sephora case: Do not sell – But are you selling? (iapp.org)
