@@ -1,0 +1,31 @@
+Warrant Canary, October 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month till March 2023 following which we plan to publish quaterly transparency reports in-line with best practices of world-wide infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. The 'Egg' Laptop (ikejima.org)
+2. Seer – a GUI front end to GDB for Linux (github.com/epasveer)
+3. Why read Dostoevsky? A programmer's perspective (fhur.me)
+4. Plant-Based Meat Analogues Weaken Gastrointestinal Digestive Function (in mice) (doi.org)
+5. Everesting – Climb the Equivalent of Mt. Everest (everesting.cc)
+6. Hacking Google (h4ck1ng.google)
+7. Citrix acquired and merged with Tibco for $16.5B (cloud.com)
+8. Sofia, the Historic Airplane-Borne Telescope, Lands for the Last Time (wired.com)
+9. Lyra V2 – a better, faster, and more versatile speech codec (googleblog.com)
+10. In the Mind of a Whale: Can we make sense of the biggest brains on the planet? (hakaimagazine.com)
+11. Co-Founding Considered Harmful (florentcrivello.com)
+12. Show HN: uFuzzy.js – A tiny, efficient fuzzy search that doesn't suck (github.com/leeoniya)
+13. Ask HN: What is your cloud strategy vis-à-vis Google Cloud?
+14. Svix, the Enterprise Ready Webhook Service (YC W21) Is Hiring (Remote) (svix.com)
+15. My Kung Fu Is the Best (2009) (archive.org)
+16. Facts about State Machines (github.com/cpressey)
+17. Show HN: Stock Photos Using Stable Diffusion (ghostlystock.com)
+18. Book Reviews by Danny Yee (fiction and nonfiction) (dannyreviews.com)
+19. Dating Other Task Managers (evantravers.com)
+20. Microsoft bakes a VPN into Edge and turns it on (adguard-vpn.com)
+21. Pub400.com – Your public IBM I 7.5 server (pub400.com)
