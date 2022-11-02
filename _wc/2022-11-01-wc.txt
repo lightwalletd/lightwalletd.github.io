@@ -1,0 +1,31 @@
+Warrant Canary, November 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month till March 2023 following which we plan to publish quaterly transparency reports in-line with best practices of world-wide infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. NASA finds super-emitters of methane (smithsonianmag.com)
+2. OpenSSL 3.0.7 fixes X.509 email address buffer overflows (openssl.org)
+3. An unwilling illustrator found herself turned into an AI model (waxy.org)
+4. As last module docks, China completes its space station (nytimes.com)
+5. Show HN: A tool to help you remember shit you are interested in (recall-app.com)
+6. Auth0 Verifiable Credentials (verifiablecredentials.dev)
+7. Why I program in Erlang (2012) (evanmiller.org)
+8. Show HN: Tier.run – Terraform for Stripe (github.com/tierrun)
+9. Show HN: HiSHtory: Your shell history in context, synced, and queryable (github.com/ddworken)
+10. Cache Associativity (algorithmica.org)
+11. Moving past TCP in the data center, part 1 (lwn.net)
+12. Cook shortage threatens to sink U.S. Coast Guard operations (forbes.com/sites/craighooper)
+13. Rate Hikes Are Affecting the Economy (apricitas.io)
+14. Ask HN: Who is hiring? (November 2022)
+15. Twitter Blue for $8/Month (twitter.com/elonmusk)
+16. Show HN: Minimax – A Compressed-First, Microcoded RISC-V CPU (github.com/gsmecher)
+17. Rise of generative AI will be comparable to the rise of CGI in the early 90s (sarharibhakti.substack.com)
+18. My First Piano (jeromeleroy.com)
+19. Potluck: Dynamic documents as personal software (inkandswitch.com)
+20. Centralization is inevitable, but decentralization is right behind it (subconscious.substack.com)
+21. Chokuretsu ROM Hacking Challenges Part 1 – Cracking a Compression Algorithm (haroohie.club)
