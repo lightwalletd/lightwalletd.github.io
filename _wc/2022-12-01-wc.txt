@@ -1,0 +1,31 @@
+Warrant Canary, December 1st 2022
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month till March 2023 following which we plan to publish quaterly transparency reports in-line with best practices of world-wide infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Sperm counts worldwide are plummeting faster than we thought (nationalgeographic.com)
+2. Extism: Make all software programmable with WebAssembly (extism.org)
+3. Hijacking infrared to make a dumb device smart (kennedn.com)
+4. Human Chess is a chess variant where playing the top engine move is forbidden (abcd.party)
+5. TSMC to make 4nm chips in Arizona for Apple, AMD, Nvidia (techmonitor.ai)
+6. Isometric Pixel Art (slynyrd.com)
+7. Show HN: Natural Language Processing Demystified
+8. Hi, Hello, I’m Back at It (kottke.org)
+9. Consider Disabling Browser Push Notifications on Family and Friends Devices (lloydatkinson.net)
+10.	In some instances the fetus helps repair a ruptured amniotic sac (medicalxpress.com)
+11.	NixOS 22.11 “Raccoon” (nixos.org)
+12.	Mozilla, Microsoft yank TrustCor's root certificate authority (washingtonpost.com)
+13.	Surely you're publishing, Mr. Feynman (praveshkoirala.com)
+14.	Firezone (YC W22) is hiring engineers to work on open-source network security (ycombinator.com)
+15.	A Vim Guide for Advanced Users (thevaluable.dev)
+16.	Inkbase: Programmable Ink (inkandswitch.com)
+17.	The Women Behind Eniac (ieee.org)
+18.	Show HN: I made a 2D shoot 'em up game with Go, using Entity Component System (github.com/m110)
+19.	The enigma of Richard Schultes, Amazonian hallucinogens, and ethnobotany (2020) (sagepub.com)
+20.	Recoll – Full-text search for your desktop (lesbonscomptes.com)
+21.	The sad history of Unicode printf-style format specifiers in Visual C++ (2019) (microsoft.com)
