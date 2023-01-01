@@ -1,0 +1,31 @@
+Warrant Canary, January 1st 2023
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+The next statement will be published on the first day of each month till March 2023 following which we plan to publish quaterly transparency reports in-line with best practices of world-wide infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Rant: Year of Linux on the Desktop (liw.fi)
+2. Pop2Piano: Pop Audio-Based Piano Cover Generation (sweetcocoa.github.io)
+3. The internet wants to be fragmented (noahpinion.substack.com)
+4. Raspberry Pi security alarm – the basics (cavelab.dev)
+5. Ask HN: How does a hobby programmer get hired?
+6. Ripes: Visual computer architecture simulator, assembly code editor for RISC-V (github.com/mortbopet)
+7. Easy, alternative soft deletion: `deleted_record_insert` (brandur.org)
+8. Map, Filter, Reduce in Fortran (2019) (milancurcic.com)
+9. Competitive programming in Haskell: better binary search (byorgey.wordpress.com)
+10. Practice typing by retyping entire novels (typelit.io)
+11. The Fable of the Dragon-Tyrant (nickbostrom.com)
+12. Posters of the IPv4 and IPv6 internet as of Jan 1, 2023 (vad.solutions)
+13. AI Voice Generator: Text to Speech Software (murf.ai)
+14. Skio (YC S20) is hiring – subscriptions for Shopify, easy ReCharge migrations (skio.com)
+15. Ask HN: What are the best open source TypeScript projects I can learn from?
+16. Get Running with Couch to 5K (nhs.uk)
+17. Matrix Community Year in Review 2022 (neko.dev)
+18. Digital Logic Sim (sebastian.itch.io)
+19. Draw SVG rope using JavaScript (muffinman.io)
+20. Report on an Unidentified Space Station (1982) (uchicago.edu)
+21. On Reflection (neelnanda.io)
