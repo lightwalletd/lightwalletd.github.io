@@ -4,7 +4,7 @@ Warrant Canary, February 1st 2023
 2. We have not complied with any National Security Letters or FISA court orders regarding our software.
 3. We have not been subject to any gag order by a FISA court regarding our software.
 
-The next statement will be published on the first day of each month till March 2023 following which we plan to publish quaterly transparency reports in-line with best practices of world-wide infrastructure service providers.
+The next statement will be published on the first day of each month till March 2023 following which we plan to publish quarterly transparency reports in-line with the best practices of worldwide infrastructure service providers.
 
 HN top 21 front page (https://news.ycombinator.com)
 
