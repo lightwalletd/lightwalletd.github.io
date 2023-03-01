@@ -1,0 +1,32 @@
+Warrant Canary, March 1st 2023
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+This is the last monthly warrant canary statement.
+Nighthawk Apps will publish quarterly transparency reports in-line with the best practices of public infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Daniel Stenberg and the home of curl in Stockholm, Sweden (hackerstations.com)
+2. Microsoft Kosmos-1: A Multimodal Large Language Model (github.com/microsoft)
+3. Bitwise Division (p5r.org)
+4. OpenAI Is Now Everything It Promised Not to Be: Closed-Source, and For-Profit (vice.com)
+5. Advice to Aimless, Excited Programmers (2010) (dadgum.com)
+6. Experts say humans could be wrestling AI for control by 2035 (aimagazine.com)
+7. TrueVault Is Hiring Our Head of Engineering (ycombinator.com)
+8. Algorithm edits every sales demo into a highlight-reel video (demotime.com)
+9. AMD Zen2 ymm registers rolling back (lkml.org)
+10. KWOK: Kubernetes WithOut Kubelet (kubernetes.dev)
+11. Steel was already being used in Europe 2,900 years ago, shows study (phys.org)
+12. Indirect Prompt Injection on Bing Chat (greshake.github.io)
+13. Tauri Mobile – Develop Mobile Apps with JavaScript and Rust (studioterabyte.nl)
+14. US Pedestrian Death Rate Increased 9x Faster Than Population 2019 to 2022 (streetsblog.org)
+15. You can watch Pluto TV in VLC, and the MPA considers this piracy (theverge.com)
+16. Healing the brain: hydrogels enable neuronal tissue growth (alphagalileo.org)
+17. Jailbreak Chat: A collection of ChatGPT jailbreaks (jailbreakchat.com)
+18. How they filmed The Last of Us arcade scene (arcade-museum.com)
+19. Launch HN: Pyq (YC W23) – Simple APIs to Popular AI Models
+20. “Clean” code, horrible performance (computerenhance.com)
+21. LokiOS: A new version of CP/M 2.2, written from scratch (vcfed.org)
