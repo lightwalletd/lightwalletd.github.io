@@ -15,8 +15,8 @@ The new setup of Nighthawk Apps’ light client infrastructure consists of four 
 | --- | --- | --- |
 | North America | na.lightwalletd.com | 443 |
 | South America | sa.lightwalletd.com | 443 |
-| Europe | eu.lightwalletd.com | 443 |
-| Asia | ai.lightwalletd.com | 443 |
+| Europe & Africa | eu.lightwalletd.com | 443 |
+| Asia & Oceania | ai.lightwalletd.com | 443 |
 
 [Click here](https://main--dreamy-pithivier-3c39d0.netlify.app/) to find the closest cluster to your region.
 
