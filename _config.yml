@@ -1,5 +1,5 @@
 # ----------- CONFIGURABLE START -----------
-title:            "mainnet.lightwalletd.com:9067 // testnet.lightwalletd.com:9067"
+title:            "mainnet.lightwalletd.com:9067 // testnet.lightwalletd.com:9067 // na.lightwalletd.com:443 // sa.lightwalletd.com:443 // eu.lightwalletd.com:443 // ai.lightwalletd.com:443 "
 description:      "Zcash public mainnet & testnet lightwalletd service by Nighthawk Apps"
 url:              https://lightwalletd.com # Site url, without a slash at the end.
 signoff:          "Nighthawk Apps" # Your name
