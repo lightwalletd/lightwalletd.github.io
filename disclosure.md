@@ -2,7 +2,7 @@
 title: Disclosure Policy
 ---
 
-Do not disclose any bug or vulnerability on public forums, message boards, mailing lists, etc. prior to responsibly disclosing to Nighthawk Team and giving sufficient time for the issue to be fixed and deployed. Do not execute on or exploit any vulnerability.
+Do not disclose any bug or vulnerability on public forums, message boards, mailing lists, etc. prior to responsibly disclosing to Nighthawk Apps and giving sufficient time for the issue to be fixed and deployed. Do not execute on or exploit any vulnerability.
 
 ### Reporting a Bug or Vulnerability
 When reporting a bug or vulnerability, please provide the following to nighthawkwallet@protonmail.com
@@ -19,8 +19,10 @@ We highly encourage all disclosures to be encrypted to prevent interception and 
 ## Disclaimers
 There are some known areas for improvement:
 
-lightwalletd is under active development, some features are more stable than others. The code has not been subjected to a thorough review by an external auditor, and recent code changes have not yet received security review from Electric Coin Company's security team.
+- lightwalletd is under active development, some features are more stable than others.
+- The service depends upon zcashd, the underlying Zcash node implementation.
+- The code has not been subjected to a thorough review by an external auditor, and recent code changes have not yet received security review from Electric Coin Company security team or Taylor Hornby, Zcash Community Grants code auditor.
 
 Developers should familiarize themselves with the wallet app threat model, since it contains important information about the security and privacy limitations of light wallets that use lightwalletd.
 
-See the [Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) for more information about the security and privacy limitations of the wallet.
+For more information regarding the security and privacy limitations of the wallet, please refer to the [Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html).
