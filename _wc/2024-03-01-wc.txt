@@ -1,0 +1,32 @@
+Warrant Canary, March 1st 2024
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+This is the last monthly warrant canary statement.
+Nighthawk Apps will publish quarterly transparency reports in-line with the best practices of public infrastructure service providers.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. SymPy: Symbolic Mathematics in Python (sympy.org)
+2. The Amazon forest has an almost 3x year-on-year increase in fires in February (postsen.com)
+3. Rewrite the VP9 codec library in Rust (kernel.org)
+4. The Era of 1-bit LLMs: ternary parameters for cost-effective computing (arxiv.org)
+5. Testcontainers (testcontainers.com)
+6. Show HN: I made an app to use local AI as daily driver (recurse.chat)
+7. Why I use Firefox (xn--ime-zza.eu)
+8. Airfoil (ciechanow.ski)
+9. GoboLinux (gobolinux.org)
+10. Montage Fallacy (herbertlui.net)
+11. Why Python's Integer Division Floors (2010) (python-history.blogspot.com)
+12. Qualcomm has open sourced more than 80 AI models (huggingface.co)
+13. Universal Domain Types (mmapped.blog)
+14. Micron Kicks Off Production of HBM3E Memory (anandtech.com)
+15. Blind, Alone, and Confused for 24 Hours Challenge (2020) (mattlakeman.org)
+16. JEP 467: Markdown Documentation Comments (openjdk.org)
+17. The leap year is February 29, not December 32 due to a Roman calendar quirk (theconversation.com)
+18. Serverless Horrors (serverlesshorrors.com)
+19. Google pays publishers to test AI tool that scrapes sites to craft new content (adweek.com)
+20. Europe probes Microsoft's €15M stake in AI upstart Mistral (theregister.com)
+21. Neanderthals' use of complex adhesives shows high cognitive abilities (phys.org)
