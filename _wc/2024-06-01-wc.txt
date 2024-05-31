@@ -1,0 +1,31 @@
+Warrant Canary, June 1st 2024
+
+1. We have not placed any backdoors into zcashblockexplorer.com or lightwalletd.com software, and we have not complied with any requests to do so.
+2. We have not complied with any National Security Letters or FISA court orders regarding our software.
+3. We have not been subject to any gag order by a FISA court regarding our software.
+
+This is the last monthly warrant canary statement following the decommissioning of the zcashblockexplorer.com and lightwalletd.com service.
+
+HN top 21 front page (https://news.ycombinator.com)
+
+1. Engineering for Slow Internet (brr.fyi)
+2. Every mountain, building and tree shadow in the world simulated for any time (shademap.app)
+3. Brave launches Search Ads in key markets after successful test phase (brave.com)
+4. Intel's Anti-Upgrade Tricks Defeated with Kapton Tape (hackaday.com)
+5. “Imprecise” language models are smaller, speedier, and nearly as accurate (ieee.org)
+6. Spotify won't open-source Car Thing, but starts refund process (arstechnica.com)
+7. Global tourism is booming. These people would rather it wasn't (bbc.com)
+8. Spots, stripes and more: Working out the logic of animal patterns (knowablemagazine.org)
+9. Show HN: Wadzilla. Play DOOM in Zork (github.com/scottvr)
+10. How to Think Like a Computer Scientist: Interactive Edition (levjj.github.io)
+11. Japan's push to make all research open access (nature.com)
+12. Things you wish you didn't need to know about S3 (plerion.com)
+13. The Pumpkin Eclipse (lumen.com)
+14. YOLOv5 on FPGA with Hailo-8 and 4 Pi Cameras (fpgadeveloper.com)
+15. Superconducting Computer (ieee.org)
+16. Unexpected anti-patterns for engineering leaders (firstround.com)
+17. Don't DRY Your Code Prematurely (googleblog.com)
+18. The Scully Effect (theastoundinganalogcompanion.com)
+19. Geometry for Entertainment (1950) (archive.org)
+20. The Elusive Byzantine Empire (2019) (historytoday.com)
+21. Surviving History: The Fever (2014) (theappendix.net)

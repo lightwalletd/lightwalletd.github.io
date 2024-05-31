@@ -15,9 +15,6 @@ links:
   - name:         Links
     url:          /links
     external:     false
-  - name:         Status
-    url:          https://status.lightwalletd.com
-    external:     true
 # ------------ CONFIGURABLE END ------------
 
 permalink:        /posts/:title
