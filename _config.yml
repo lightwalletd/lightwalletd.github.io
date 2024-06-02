@@ -1,6 +1,6 @@
 # ----------- CONFIGURABLE START -----------
 title:            "lightwalletd.com by Nighthawk Apps"
-description:      "Geographically distributed Zcash public main-net & test-net lightwalletd infrastructure by Nighthawk Apps"
+description:      "(Decommissioned) Geographically distributed Zcash public main-net & test-net lightwalletd infrastructure by Nighthawk Apps"
 url:              https://lightwalletd.com # Site url, without a slash at the end.
 signoff:          "Nighthawk Apps" # Your name
 share:            false # Turn on twitter and facebook share buttons
