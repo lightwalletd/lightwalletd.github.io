@@ -20,9 +20,7 @@ We highly encourage all disclosures to be encrypted to prevent interception and 
 There are some known areas for improvement:
 
 - lightwalletd is under active development, some features are more stable than others.
-- The service depends upon zcashd, the underlying Zcash node implementation.
-- The code has not been subjected to a thorough review by an external auditor, and recent code changes have not yet received security review from Electric Coin Company security team or Taylor Hornby, Zcash Community Grants code auditor.
+- The service depends upon darkfid, the underlying DarkFi node implementation.
+- The recent code may have not been subjected to a thorough review by an external auditor.
 
-Developers should familiarize themselves with the wallet app threat model, since it contains important information about the security and privacy limitations of light wallets that use lightwalletd.
-
-For more information regarding the security and privacy limitations of the wallet, please refer to the [Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html).
+Developers should familiarize themselves with the light wallet app threat model, since it contains important information about the security and privacy limitations of light wallets that use lightwalletd infrastructure even though the DarkFi chain's transaction graph is fully private.

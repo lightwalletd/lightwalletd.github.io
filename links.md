@@ -2,10 +2,10 @@
 title: Links
 ---
 
-- Documentation for [lightwalletd APIs](https://zcash.readthedocs.io/en/latest/lightwalletd/index.html)
+- Documentation for [DarkFi lightwalletd APIs](https://github.com/nighthawk-apps/darkfi-lightwalletd/blob/main/docs/readme-extended.md)
 
-- [Zcashd GitHub repo](https://github.com/zcash/zcash)
+- [darkfi-lightwalletd GitHub repo](https://github.com/nighthawk-apps/darkfi-lightwalletd)
 
-- lightwalletd project [respository](https://github.com/zcash/lightwalletd)
+- [blackhawk GitHub repo](https://github.com/nighthawk-apps/blackhawk)
 
 - [@lightwalletd on Twitter](https://twitter.com/lightwalletd)
