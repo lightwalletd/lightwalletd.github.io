@@ -1,0 +1,20 @@
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top wrap">
+	<a class="brand" href="{{ '/' | relative_url }}"><i class="mark bloom" aria-hidden="true"></i><span>lightwalletd</span></a>
+	<nav aria-label="Main">
+		{%- for item in site.data.nav %}
+		<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+		{%- endfor %}
+	</nav>
+	<div class="tools">
+		<button class="theme" type="button" data-theme-switch hidden><i aria-hidden="true"></i><span>Light</span></button>
+	</div>
+	<details class="menu">
+		<summary>Menu</summary>
+		<nav aria-label="Menu">
+			{%- for item in site.data.nav %}
+			<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+			{%- endfor %}
+		</nav>
+	</details>
+</header>

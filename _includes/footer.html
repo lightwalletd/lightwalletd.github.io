@@ -1,0 +1,37 @@
+<footer class="bottom">
+	<div class="hall" aria-hidden="true"></div>
+	<div class="foot">
+		<div class="wrap">
+			<div class="foot-cols">
+				<div>
+					<h2>The server</h2>
+					<ul>
+						<li><a href="{{ '/connect' | relative_url }}">Use it from a wallet</a></li>
+						<li><a href="{{ '/run' | relative_url }}">Run your own</a></li>
+						<li><a href="{{ '/protocol' | relative_url }}">Protocol</a></li>
+						<li><a href="{{ site.server_repo }}">Source code</a></li>
+					</ul>
+				</div>
+				<div>
+					<h2>This site</h2>
+					<ul>
+						<li><a href="{{ '/archive' | relative_url }}">Archive and old warrant canaries</a></li>
+						<li><a href="{{ '/links' | relative_url }}">Links</a></li>
+						<li><a href="{{ '/feed.xml' | relative_url }}">News feed (RSS)</a></li>
+					</ul>
+				</div>
+				<div>
+					<h2>Nighthawk</h2>
+					<ul>
+						<li><a href="{{ site.wallet_link }}">Nighthawk Wallet</a></li>
+						<li><a href="{{ site.organization_link }}">Nighthawk Apps</a></li>
+						<li><a href="{{ site.x_link }}">@lightwalletd on X</a></li>
+						<li><a href="{{ '/disclosure' | relative_url }}">Report a security problem</a></li>
+					</ul>
+				</div>
+			</div>
+			<p class="fine">This site has no trackers and loads nothing from anyone else. The server is free software under the <a href="{{ site.server_repo }}/blob/main/LICENSE">AGPL, version 3 or later</a>.</p>
+			<p class="fine copyright">© 2020-{{ site.time | date: "%Y" }} <a href="{{ site.organization_link }}">{{ site.organization_name }}</a></p>
+		</div>
+	</div>
+</footer>

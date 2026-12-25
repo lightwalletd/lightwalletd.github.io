@@ -1,0 +1,40 @@
+---
+title: Archive
+lead: What this site said in its Zcash years, kept as it was.
+description: The warrant canaries and posts from the Zcash service of lightwalletd.com, which ended on 31 May 2024. Words, dates and signatures are unchanged.
+picture: boxes
+---
+{%- assign wc = site.site_repo | append: '/blob/gh-pages/_wc/' %}
+<p>lightwalletd.com used to run servers for Zcash wallets. That service ended on 31 May 2024. The pages below belong to it. Their words, dates and signatures are unchanged, and their old addresses still work.</p>
+
+<h2 id="canaries">Warrant canaries</h2>
+<p>There are 27, each with its text and two signature files. They came out every month from March 2021 to March 2023, and then in March and June 2024. The one from June 2024 is the last. It came with the notice that the service had ended.</p>
+{%- assign years = "2024,2023,2022,2021" | split: "," %}
+{%- for y in years %}
+<section class="year">
+	<h3>{{ y }}</h3>
+	<ul>
+		{%- for post in site.posts %}
+		{%- assign py = post.date | date: "%Y" %}
+		{%- if py == y and post.title contains "Warrant Canary" %}
+		{%- assign day = post.date | date: "%Y-%m-%d" %}
+		{%- assign when = post.date | date: "%-d %B %Y" %}
+		<li><a class="page" href="{{ post.url | relative_url }}">{{ post.date | date: "%-d %B" }}</a> <span><a href="{{ wc }}{{ day }}-wc.txt" aria-label="Text of {{ when }}">Text</a> <a href="{{ wc }}{{ day }}-adi.txt" aria-label="Signature by Adi of {{ when }}">Adi</a> <a href="{{ wc }}{{ day }}-vamsi.txt" aria-label="Signature by Vamsi of {{ when }}">Vamsi</a></span></li>
+		{%- endif %}
+		{%- endfor %}
+	</ul>
+</section>
+{%- endfor %}
+<p class="fine">The date opens the page as it was published. Text, Adi and Vamsi open the text and the two signatures on GitHub. They were signed with Keybase, by <a href="https://keybase.io/adi">adi</a> and <a href="https://keybase.io/vamsi">vamsi</a>.</p>
+
+<h2 id="posts">Other posts</h2>
+<ul class="posts">
+	{%- for post in site.posts %}
+	{%- assign py = post.date | date: "%Y" | plus: 0 %}
+	{%- if py < site.darkfi_since %}
+	{%- unless post.title contains "Warrant Canary" and post.title != "Decommissioning Notice and Warrant Canary June 2024" %}
+	<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+	{%- endunless %}
+	{%- endif %}
+	{%- endfor %}
+</ul>

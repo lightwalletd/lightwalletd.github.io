@@ -1,5 +1,7 @@
 ---
 title: Disclosure Policy
+description: How to report a security problem in lightwalletd in private, and where to send it.
+picture: note
 ---
 
 Do not disclose any bug or vulnerability on public forums, message boards, mailing lists, etc. prior to responsibly disclosing to Nighthawk Apps and giving sufficient time for the issue to be fixed and deployed. Do not execute on or exploit any vulnerability.
@@ -24,3 +26,8 @@ There are some known areas for improvement:
 - The recent code may have not been subjected to a thorough review by an external auditor.
 
 Developers should familiarize themselves with the light wallet app threat model, since it contains important information about the security and privacy limitations of light wallets that use lightwalletd infrastructure even though the DarkFi chain's transaction graph is fully private.
+
+## Read more
+
+- [What the server defends against, and what it doesn't](https://github.com/nighthawk-apps/darkfi-lightwalletd/blob/main/docs/security-threat-model.md)
+- [The security policy of darkfi-lightwalletd](https://github.com/nighthawk-apps/darkfi-lightwalletd/blob/main/SECURITY.md)

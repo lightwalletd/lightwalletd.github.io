@@ -1,13 +1,107 @@
 ---
+layout: default
+title: darkfi-lightwalletd
 ---
+<section class="hero">
+	<div class="wrap hero-in">
+		<div class="say">
+			<h1><i class="mark bloom" aria-hidden="true"></i>darkfi-<wbr>lightwalletd</h1>
+			<p class="lead">The server that lets a phone use DarkFi without downloading all of it. It never holds a key.</p>
+			{% include servers.html %}
+			<p class="acts"><a class="btn" href="{{ '/connect' | relative_url }}">Use it from a wallet</a> <a class="btn quiet" href="{{ '/run' | relative_url }}">Run your own</a></p>
+			<p class="fine">This is a trial on a test network. The coins there have no value, and the server may stop at any time.</p>
+		</div>
+		<div class="racks" role="img" aria-label="Drawing: a rack of servers under a lit sign that says testnet, wired to a phone and a laptop. Behind it stands a dark rack with the sign mainnet and a tag that says soon.">
+			<i class="led a"></i><i class="led b"></i><i class="led c"></i><i class="led d"></i><i class="led e"></i><i class="led f"></i>
+		</div>
+	</div>
+</section>
 
-<ul class="list pa0">
-  {% for post in site.posts %}
-  <li class="mv2">
-    <a href="{{ site.url }}{{ post.url }}" class="db pv1 link blue hover-mid-gray">
-      <time class="fr silver ttu">{{ post.date | date_to_string }} </time>
-      {{ post.title }}
-    </a>
-  </li>
-  {% endfor %}
-</ul>
+<section class="band shaded">
+	<div class="wrap">
+		<h2>From the network to your phone</h2>
+		<p class="lead">A full DarkFi node is a lot to ask of a phone. So the server does the heavy part.</p>
+	</div>
+	<ol class="belt">
+		<li>
+			<div class="pic hear" aria-hidden="true"></div>
+			<h3>A node listens</h3>
+			<p>It follows the DarkFi network and checks every block. The server reads the new ones from it.</p>
+		</li>
+		<li>
+			<div class="pic trim" aria-hidden="true"></div>
+			<h3>The server trims</h3>
+			<p>Proofs, signatures and mining data come off. What's left is the part a wallet needs to find its payments.</p>
+		</li>
+		<li>
+			<div class="pic find" aria-hidden="true"><i class="bit"></i><i class="bit two"></i></div>
+			<h3>Your wallet looks</h3>
+			<p>It tries your key on every payment in the small blocks. That happens on your device, so the server doesn't learn which ones are yours.</p>
+		</li>
+	</ol>
+	<div class="wrap"><p class="after">When you pay someone, the server passes your payment on to the network.</p></div>
+</section>
+
+<section class="band">
+	<div class="wrap">
+		<h2>What it knows about you</h2>
+		<div class="knows">
+			<div>
+				<h3>It sees</h3>
+				<ul class="dots">
+					<li>Which stretch of blocks your wallet asks for</li>
+					<li>The payments it passes on, which are encrypted</li>
+					<li>Your IP address, if you connect without Nym or Tor</li>
+				</ul>
+			</div>
+			<div>
+				<h3>It never sees</h3>
+				<ul class="ticks">
+					<li>Your 22 words or your keys</li>
+					<li>Your balance</li>
+					<li>Which payments in those blocks are yours</li>
+				</ul>
+			</div>
+		</div>
+		<p class="after">There's no account, so there's nothing to sign up for. The public server is behind Cloudflare, which can see the same things.</p>
+		<p class="after">A server can't take or fake your money, but it could show you an old state of the network. The wallet relies on it for the newest blocks. <a href="{{ site.server_repo }}/blob/main/docs/security-threat-model.md">What it defends against, and what it doesn't</a></p>
+	</div>
+</section>
+
+<section class="band shaded">
+	<div class="wrap ways">
+		<a class="card" href="{{ '/connect' | relative_url }}">
+			<i class="pic plug" aria-hidden="true"></i>
+			<h2>Use ours</h2>
+			<p>Every Nighthawk wallet uses the test server from the start. Here are the address, the port and what to do when it won't sync.</p>
+			<span class="more">Use it from a wallet</span>
+		</a>
+		<a class="card" href="{{ '/run' | relative_url }}">
+			<i class="pic term" aria-hidden="true"></i>
+			<h2>Run your own</h2>
+			<p>On Linux or a Mac, next to a DarkFi node. Then nobody else sees what your wallet asks for.</p>
+			<span class="more">Set one up</span>
+		</a>
+	</div>
+</section>
+
+<section class="band">
+	<div class="wrap two">
+		<div>
+			<h2>News</h2>
+			<ul class="posts">
+				{%- for post in site.posts %}
+				{%- assign year = post.date | date: "%Y" | plus: 0 %}
+				{%- if year >= site.darkfi_since %}
+				<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+				{%- endif %}
+				{%- endfor %}
+			</ul>
+		</div>
+		<div class="card">
+			<h2>Looking for the warrant canaries?</h2>
+			<p>They're in the archive, with their signed texts. They belong to the Zcash service that ended on 31 May 2024, and the last one is from 1 June 2024.</p>
+			<p><a class="more" href="{{ '/archive' | relative_url }}">Open the archive</a></p>
+		</div>
+	</div>
+</section>

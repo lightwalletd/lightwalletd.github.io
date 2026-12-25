@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="cover">
+	<div class="wrap cover-in">
+		<div>
+			<h1>{{ page.heading | default: page.title }}</h1>
+			{%- if page.lead %}
+			<p class="lead">{{ page.lead }}</p>
+			{%- endif %}
+			{%- if page.button %}
+			<p class="acts"><a class="btn" href="{{ page.button_link }}">{{ page.button }}</a>{% if page.button2 %} <a class="btn quiet" href="{{ page.button2_link }}">{{ page.button2 }}</a>{% endif %}</p>
+			{%- endif %}
+		</div>
+		{%- if page.picture %}
+		<i class="pic {{ page.picture }}" aria-hidden="true"></i>
+		{%- endif %}
+	</div>
+</div>
+<div class="wrap prod">
+	{{ content }}
+</div>

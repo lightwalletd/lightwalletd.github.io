@@ -1,23 +1,37 @@
-# ----------- CONFIGURABLE START -----------
-title:            "lightwalletd.com by Nighthawk Apps"
-description:      "privacy focussed lightwalletd infrastructure by nighthawk apps"
-url:              https://lightwalletd.com # Site url, without a slash at the end.
-signoff:          "nighthawk apps" # Your name
-share:            false # Turn on twitter and facebook share buttons
+title: lightwalletd.com by Nighthawk Apps
+description: >-
+  darkfi-lightwalletd is the server behind the Nighthawk wallets. It lets a phone use DarkFi
+  without downloading all of it. Use the public testnet server, or run your own.
+url: https://lightwalletd.com
 
-links:
-  - name:         News
-    url:          /
-    external:     false
-  - name:         Disclosure Policy
-    url:          /disclosure
-    external:     false
-  - name:         Links
-    url:          /links
-    external:     false
-# ------------ CONFIGURABLE END ------------
+# Links
+github_org: https://github.com/nighthawk-apps
+server_repo: https://github.com/nighthawk-apps/darkfi-lightwalletd
+site_repo: https://github.com/lightwalletd/lightwalletd.github.io
+organization_name: Nighthawk Apps
+organization_link: https://nighthawkapps.com
+wallet_link: https://nighthawkwallet.com
+x_link: https://twitter.com/lightwalletd
 
-permalink:        /posts/:title
+# Addresses of the servers are in _data/networks.yml, the download in _data/release.yml.
+
+# Posts keep the addresses they have had since 2021. Don't change this line.
+permalink: /posts/:title
+timezone: Etc/UTC
+markdown: kramdown
+
+# Posts from before this year are about the Zcash service. They get a note and are listed in the archive.
+darkfi_since: 2026
+
 defaults:
-  - values:
-      layout: "default"
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

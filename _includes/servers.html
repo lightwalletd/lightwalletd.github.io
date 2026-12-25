@@ -1,0 +1,17 @@
+{%- comment %} The public servers from _data/networks.yml, each on its own line {% endcomment -%}
+<div class="card slate servers">
+	{%- for n in site.data.networks %}
+	{%- if n.host %}
+	{%- capture address %}https://{{ n.host }}:{{ n.port }}{% endcapture %}
+	<div class="srv">
+		<h2><i class="dot on" aria-hidden="true"></i>{{ n.name }}</h2>
+		<p><code>https://<wbr>{{ n.host }}:{{ n.port }}</code> <button class="btn quiet small" type="button" data-copy="{{ address }}" hidden>Copy</button></p>
+	</div>
+	{%- else %}
+	<div class="srv off">
+		<h2><i class="dot" aria-hidden="true"></i>{{ n.name }}</h2>
+		<p>Coming soon</p>
+	</div>
+	{%- endif %}
+	{%- endfor %}
+</div>

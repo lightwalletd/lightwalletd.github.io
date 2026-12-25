@@ -1,0 +1,9 @@
+# The public servers. A network without a host shows as "Coming soon".
+# When mainnet opens, fill in its host and port here, and every page follows.
+- name: Testnet
+  host: testnet.lightwalletd.com
+  port: 443
+
+- name: Mainnet
+  host:
+  port:

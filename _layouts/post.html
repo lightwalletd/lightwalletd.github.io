@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{%- assign year = page.date | date: "%Y" | plus: 0 %}
+<article class="doc wrap">
+	{%- if year < site.darkfi_since %}
+	<p class="old"><strong>From the archive.</strong> This page belongs to the Zcash service of lightwalletd.com, which ended on 31 May 2024. It's kept as it was published. Don't use server addresses you find in it. <a href="{{ '/archive' | relative_url }}">All archived pages</a></p>
+	{%- endif %}
+	<p class="when"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+	<h1>{{ page.title }}</h1>
+	{{ content }}
+	<p class="fine">Published by {{ site.organization_name }} on {{ page.date | date: "%-d %B %Y at %H:%M" }} UTC.</p>
+	<nav class="turn" aria-label="Posts">
+		{%- if page.previous %}
+		<a href="{{ page.previous.url | relative_url }}" rel="prev"><small>Earlier</small> {{ page.previous.title }}</a>
+		{%- endif %}
+		{%- if page.next %}
+		<a href="{{ page.next.url | relative_url }}" rel="next"><small>Later</small> {{ page.next.title }}</a>
+		{%- endif %}
+	</nav>
+</article>

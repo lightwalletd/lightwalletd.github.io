@@ -1,0 +1,10 @@
+# After a release: change the versions, the size and the date, and open the download once.
+# The newest version that has a file to download
+version: 0.3.24
+file: darkfi-lightwalletd-0.3.24-linux-x86_64
+size: 4.5 MB
+# The newest version, if it is out as source code only. Leave it empty otherwise.
+source_version: 0.3.25
+# gRPC protocol version
+proto: 3.0.0
+checked: 25 December 2026
