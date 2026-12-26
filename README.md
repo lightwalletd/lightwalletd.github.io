@@ -7,6 +7,7 @@ The site of [darkfi-lightwalletd](https://github.com/nighthawk-apps/darkfi-light
 | What | Where |
 |---|---|
 | Address and port of the servers | `_data/networks.yml`. Mainnet shows as "Coming soon" until it has a host and a port there |
+| Drawings and steps for the day mainnet opens | `_mainnet/`. Jekyll skips that folder |
 | Version and download | `_data/release.yml` |
 | Pages | `index.html`, `connect.md`, `run.md`, `protocol.md`, `tech.md`, `links.md`, `disclosure.md`, `archive.html` |
 | News | A new file in `_posts/`. Its address becomes `/posts/` and the name after the date |
