@@ -5,7 +5,7 @@
 	<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 	<meta name="referrer" content="no-referrer">
 
-	{%- if page.url == '/' %}{% assign head_title = 'darkfi-lightwalletd · the light wallet server for DarkFi' %}{% else %}{% assign head_title = page.title | append: ' · lightwalletd.com' %}{% endif %}
+	{%- if page.url == '/' %}{% assign head_title = 'Public darkfi-lightwalletd server' %}{% else %}{% assign head_title = page.title | append: ' · lightwalletd.com' %}{% endif %}
 	{%- if page.date %}{% assign head_description = page.content | strip_html | strip_newlines | truncate: 150 %}{% else %}{% assign head_description = page.description | default: site.description | strip %}{% endif %}
 	<title>{{ head_title | escape }}</title>
 	<meta name="description" content="{{ head_description | escape }}">
