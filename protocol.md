@@ -43,4 +43,4 @@ If the server answers `RESOURCE_EXHAUSTED` or `UNAVAILABLE`, wait a moment and t
 
 ## UnifOMR
 
-This is an experiment. The server finds your payments for you, without learning which ones they are. It's off in the wallets by default, and it [misses some payments](https://github.com/nighthawk-apps/darkfi-lightwalletd/blob/main/docs/unifomr_mvp_limits.md).
+This is an experiment. The server finds your payments for you, without learning which ones they are. It's off in the wallets by default, because it misses some payments and downloads more than normal sync. [How it works, and what we measured](/tech)
